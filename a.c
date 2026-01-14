@@ -2,6 +2,6 @@
 
 int main(void) {
   int i = 10;
-  printf("i");
+  printf("i=%d", i);
   return 0;
 }
