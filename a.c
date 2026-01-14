@@ -2,6 +2,8 @@
 
 int main(void) {
   int i = 10;
-  printf("i=%d", i);
+  for (int k = 0; k < i; k++) {
+    printf("i=%d", k + i);
+  }
   return 0;
 }
